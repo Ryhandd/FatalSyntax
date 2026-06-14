@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+
+# PyInstaller / Packaging build output
+build/
+dist/
+*.spec
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# System and IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
